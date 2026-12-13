@@ -1,0 +1,2 @@
+你是資料整理員。以下為2026高雄聖誕生活節耶誕小鎮12/11-13出席品牌(34): 斐蘭詩Balancing、BAHAY菲律賓小吃、豐澤復刻飲品、木桶愛玉、丞心丞義、福泰洋行、煮客實驗室cookerlab、焦糖家日式烤布丁、秋菓草莓大福、傲蕉香蕉煎餅、吉獅吉事吉拿棒、一一甜點、綠皮箱糕點Le Bouquiniste、巧遇雞蛋燒菓子、Maru日式糰子、木子口烘焙工作室、BoBo's bakery、YU-DO.BAKERY、五吉刈包、Saycheese起司餃專賣、アケド騎樓雞排、小扁擔米糕、MeatyPit德州燒烤、一杯手撕雞吧、泰肚、Galilee有海鐵板燒、SLIDE BURGER、Trunk Pizza後車廂披薩、蔬三Susan、百風鮮味煮、Vutjulj食者、另起滷灶、咖哩燁Curry Ye、HoJa Kitchen義法烤餅專賣。
+請依攤名分類(鹹食/甜點/飲品/文創手作/其他)，輸出JSON陣列，每筆{name,cat,note}，note只寫依攤名可判讀的品類並註明「依攤名分類」，不確定的cat填「其他」、note填「品類待確認，菜單以現場為準」。不要捏造菜單價格。只輸出JSON。
